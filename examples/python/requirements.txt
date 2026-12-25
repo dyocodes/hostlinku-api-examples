@@ -1,4 +1,5 @@
-# Only needed for sdk_openai.py and sdk_anthropic.py.
-# chat.py, messages.py and responses.py use the standard library only.
+# Only needed for sdk_openai.py, sdk_anthropic.py, and sdk_gemini.py.
+# chat.py, messages.py, responses.py, and gemini.py use the standard library only.
 openai
 anthropic
+google-genai
